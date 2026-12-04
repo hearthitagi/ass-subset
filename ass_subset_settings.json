@@ -1,0 +1,10 @@
+{
+  "input": "D:/[VCB-S&philosophy-raws]Sora no Otoshimono[S00E02][Voice Comic v2][Hi10p_1080p][BDRip][x264_flac].sc.ass",
+  "output": "D:/",
+  "font_dirs": [
+    "D:/fonts"
+  ],
+  "export_fonts": false,
+  "keep_encoding": true,
+  "recursive": false
+}
